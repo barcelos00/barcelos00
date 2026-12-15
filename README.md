@@ -1,11 +1,11 @@
 <div align="center">
 
-# Olá, mundo! Eu sou o Victor Barcelos 
+# Olá, mundo! Eu sou o Victor Barcelos 👋
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=20&pause=1000&color=8921CF&center=true&vCenter=true&width=650&lines=Estudante+de+Ciência+da+Computação;Desenvolvedor+Full-Stack;+Python+e+Web;Construindo+soluções+e+automações)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Desenvolvedor+Full-Stack;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;APIs+REST+%7C+Automa%C3%A7%C3%B5es+%7C+Dados)](https://git.io/typing-svg)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/victor-santos-barcelos-1381ba17b/)" target="_blank">
+  <a href="https://www.linkedin.com/in/victor-santos-barcelos-1381ba17b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:victorsantosbarcelos@gmail.com">
@@ -14,7 +14,7 @@
   <a href="https://instagram.com/barcelos_9" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://victorbarcelos.notion.site/1922d8d735bc800989adf3fc87841436?v=1922d8d735bc80f7b763000c581a188f&pvs=4" target="_blank">
+  <a href="https://victorbarcelos.notion.site/1922d8d735bc800989adf3fc87841436?v=1922d8d735bc800989adf3fc87841436&pvs=4" target="_blank">
     <img src="https://img.shields.io/badge/Caderno_de_Estudos-Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" />
   </a>
 </p>
@@ -23,24 +23,24 @@
 
 ---
 
-### 👨‍💻 Sobre Mim
+## 👨‍💻 Sobre Mim
 
-- 🎓 Graduando em **Ciência da Computação** pelo **UniCEUB**.
-- 🚀 Foco no desenvolvimento de software **Full-Stack**, criação de **APIs REST** e automações.
-- 💡 Background complementar em **Gestão Financeira** e curso profissionalizante de **Programador Web** (SENAC).
+- 🎓 Graduando em Ciência da Computação pelo UniCEUB, indo para o 5º semestre (formação prevista para 2028).
+- 📍 Brasília/DF — buscando estágio em Desenvolvimento de Software, remoto ou em Brasília.
+- 🚀 Foco no desenvolvimento de software Full-Stack, criação de APIs REST e automações.
+- 💡 Background complementar em Gestão Financeira e curso profissionalizante de Programador Web (SENAC, 240h).
 - 🔒 Estudando arquitetura de software, redes de computadores e fundamentos de cibersegurança.
-- 💬 Idiomas: **Inglês Avançado**.
+- 💬 Idiomas: Inglês intermediário-avançado (leitura e escrita avançadas; conversação intermediária).
 
 ---
 
-### 🛠️ Tech Stack & Ferramentas
+## 🛠️ Tech Stack & Ferramentas
 
 <div align="center">
 
 **Back-End & Dados**  
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Front-End**  
@@ -49,29 +49,28 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**DevOps, Ferramentas & Outros**  
+**Ferramentas**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
 ---
 
-### Estatísticas do GitHub
+## 📊 Estatísticas do GitHub
 
 <div align="center">
   <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=barcelos00&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
   <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=barcelos00&layout=compact&theme=tokyonight" alt="Linguagens mais usadas" />
 </div>
 
+---
 
+## 🚀 Projetos em Destaque
 
-### Projetos em Destaque
-
-| Projeto | Descrição | Repositório |
+| Projeto | Descrição | Links |
 | :--- | :--- | :---: |
-| **Sintex** | Projeto desenvolvido com foco em desenvolvimento e boas práticas de programação. | [Acessar Código](https://github.com/barcelos00/Sintex) |
-| **Bootcamp 2** | Aplicações, desafios e exercícios práticos desenvolvidos durante o treinamento. | [Acessar Código](https://github.com/barcelos00/bootcamp2) |
-<br>
+| **Sintex** | Sistema web full-stack para gestão de restaurantes, com autenticação, painel administrativo de cardápios e avaliações de clientes. `React` · `PHP 8` · `MySQL` | [Demo](#) · [Código](https://github.com/barcelos00) |
+| **CashQuest** | Aplicação web de controle financeiro pessoal: receitas e despesas, compras parceladas distribuídas nos meses seguintes e gráficos de fluxo e saldo. | [Demo](#) |
+| **Pensionato Pro** | Vitrine e gestão de acomodações (versão de teste), com área administrativa, financeiro, inquilinos e quartos. | [Demo](#) · [Código](https://github.com/barcelos00) |
+| **Bootcamp 2** | Aplicações, desafios e exercícios práticos desenvolvidos durante o treinamento. | [Código](https://github.com/barcelos00) |
