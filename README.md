@@ -70,7 +70,7 @@
 
 | Projeto | Descrição | Links |
 | :--- | :--- | :---: |
-| **Sintex** | Sistema web full-stack para gestão de restaurantes, com autenticação, painel administrativo de cardápios e avaliações de clientes. `React` · `PHP 8` · `MySQL` | [Demo](#) · [Código](https://github.com/barcelos00) |
-| **CashQuest** | Aplicação web de controle financeiro pessoal: receitas e despesas, compras parceladas distribuídas nos meses seguintes e gráficos de fluxo e saldo. | [Demo](#) |
-| **Pensionato Pro** | Vitrine e gestão de acomodações (versão de teste), com área administrativa, financeiro, inquilinos e quartos. | [Demo](#) · [Código](https://github.com/barcelos00) |
+| **Sintex** | Sistema web full-stack para gestão de restaurantes, com autenticação, painel administrativo de cardápios e avaliações de clientes. `React` · `PHP 8` · `MySQL` | [Demo](https://sintex.infinityfree.me/?i=2) · [Código](https://github.com/barcelos00/SintexOrigin.git) |
+| **CashQuest** | Aplicação web de controle financeiro pessoal: receitas e despesas, compras parceladas distribuídas nos meses seguintes e gráficos de fluxo e saldo. | [Demo](https://cashquest.infinityfree.io/frontend/index.html) · [Código](https://github.com/barcelos00/cash_quest.git) |
+| **Pensionato Pro** | Vitrine e gestão de acomodações (versão de teste), com área administrativa, financeiro, inquilinos e quartos. | [Demo](https://pensionato.netlify.app/) · [Código](https://github.com/barcelos00/pensionato.git) |
 | **Bootcamp 2** | Aplicações, desafios e exercícios práticos desenvolvidos durante o treinamento. | [Código](https://github.com/barcelos00) |
